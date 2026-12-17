@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="96" viewBox="0 0 380 96">
+  <rect x="8" y="10" width="76" height="76" rx="20" fill="#1B4E39"/>
+  <circle cx="46" cy="48" r="29" fill="none" stroke="#FFDE59" stroke-width="1.8" stroke-dasharray="3.5 2.5"/>
+  <path d="M46 28 C46 24 52 24 52 28 C52 31 46 32.5 46 35.5 L26 51 C24 52.5 25.5 55.5 28 55.5 L64 55.5 C66.5 55.5 68 52.5 66 51 L46 35.5" fill="none" stroke="#F7F3E4" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M58 42 C46 42 39 49 39 61 C51 61 58 54 58 42Z" fill="#FFB340"/>
+  <text x="100" y="54" font-family="Fraunces, Georgia, serif" font-size="34" font-weight="700" fill="#1B4E39">SustainStyle</text>
+  <text x="102" y="74" font-family="Plus Jakarta Sans, -apple-system, Helvetica, Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="1.4" fill="#22A06B">WEAR BETTER · LIVE GREENER</text>
+</svg>
